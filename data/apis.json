@@ -1,0 +1,25 @@
+{
+  "apis": [
+    {
+      "id": "1",
+      "name": "Add Task",
+      "method": "POST",
+      "endpoint": "/api/tasks",
+      "description": "Create a new task"
+    },
+    {
+      "id": "2",
+      "name": "Get All Tasks",
+      "method": "GET",
+      "endpoint": "/api/tasks",
+      "description": "Retrieve all tasks"
+    },
+    {
+      "id": "3",
+      "name": "Get Single Task",
+      "method": "GET",
+      "endpoint": "/api/tasks/:id",
+      "description": "Retrieve one task using its ID"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+    "tasks": [
+        {
+      "id": "1",
+      "title": "Learn HTML",
+      "description": "Complete HTML basics",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Learn CSS",
+      "description": "Practice Flexbox and Grid",
+      "completed": false
+    },
+    {
+      "id": "1",
+      "title": "Learn JavaScript",
+      "description": "Practice functions and arrays",
+      "completed": false
+    }
+    ]
+}
